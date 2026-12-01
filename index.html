@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sorte Aqui | Sua sorte começa aqui!</title>
+
+<meta name="description" content="Conheça a Sorte Aqui e acesse nossa plataforma. Cadastre-se agora!">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(145deg, #071b15, #123e2b, #071b15);
+    color: white;
+    min-height: 100vh;
+    text-align: center;
+}
+
+header {
+    padding: 25px 15px;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 900;
+    color: #f6d66b;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: white;
+}
+
+.container {
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #d2e3d8;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* CELULAR: a tela acompanha a proporção do banner (720x1145) */
+
+.phone {
+    width: min(300px, 86vw);
+    background: #050505;
+    border: 7px solid #343434;
+    border-radius: 38px;
+    margin: 0 auto 30px;
+    padding: 10px;
+    box-shadow: 0 0 35px rgba(0,0,0,.6);
+    position: relative;
+    overflow: hidden;
+}
+
+.phone::before {
+    content: "";
+    position: absolute;
+    width: 70px;
+    height: 14px;
+    background: #050505;
+    border-radius: 20px;
+    top: 4px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+.phone-screen {
+    width: 100%;
+    aspect-ratio: 720 / 1145;
+    background: #10251a;
+    border-radius: 26px;
+    overflow: hidden;
+}
+
+.banner-link {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.banner-link img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.banner-placeholder {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: linear-gradient(160deg, #164d31, #071b15);
+}
+
+.banner-placeholder h2 {
+    font-size: 28px;
+    color: #f6d66b;
+    margin-bottom: 15px;
+}
+
+.banner-placeholder p {
+    line-height: 1.6;
+    color: white;
+}
+
+/* BOTÃO */
+
+.cta {
+    display: block;
+    width: 100%;
+    padding: 19px 15px;
+    border-radius: 12px;
+    background: linear-gradient(90deg, #f5d66c, #e5ad35);
+    color: #142719;
+    font-size: 19px;
+    font-weight: 900;
+    text-decoration: none;
+    box-shadow: 0 5px 20px rgba(245,214,108,.25);
+    transition: .3s;
+}
+
+.cta:hover {
+    transform: scale(1.04);
+    filter: brightness(1.08);
+}
+
+.info {
+    margin-top: 28px;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255,255,255,.07);
+    line-height: 1.7;
+}
+
+.info h3 {
+    color: #f6d66b;
+    margin-bottom: 10px;
+}
+
+footer {
+    padding: 25px 15px;
+    font-size: 12px;
+    color: #b8c9bf;
+    line-height: 1.7;
+}
+
+@media(max-width:400px) {
+    h1 {
+        font-size: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        SORTE <span>AQUI</span>
+    </div>
+</header>
+
+<main class="container">
+
+    <h1>Sua sorte pode começar aqui!</h1>
+
+    <p class="subtitle">
+        Conheça a Sorte Aqui e acesse nossa plataforma.
+        Entre e confira as opções disponíveis!
+    </p>
+
+    <!-- CELULAR COM BANNER CLICÁVEL -->
+
+    <div class="phone">
+        <div class="phone-screen">
+
+            <a
+              class="banner-link"
+              href="https://sorteaqui.vip/registro?indicacao=DSMD8ULJ0QJF"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Acessar cadastro Sorte Aqui"
+            >
+
+                <img
+                  src="banner.png"
+                  alt="Banner promocional Sorte Aqui"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                >
+
+                <div class="banner-placeholder" style="display:none">
+                    <h2>SORTE AQUI</h2>
+                    <p>Sua sorte começa com uma nova oportunidade!</p>
+                    <p style="margin-top:25px;color:#f6d66b;font-weight:bold">
+                        TOQUE AQUI PARA ACESSAR
+                    </p>
+                </div>
+
+            </a>
+
+        </div>
+    </div>
+
+    <!-- BOTÃO DE CADASTRO -->
+
+    <a
+      class="cta"
+      href="https://sorteaqui.vip/registro?indicacao=DSMD8ULJ0QJF"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      CADASTRE-SE AQUI
+    </a>
+
+    <div class="info">
+        <h3>🍀 Bem-vindo à Sorte Aqui!</h3>
+
+        <p>
+            Acesse nossa plataforma pelo banner ou pelo botão
+            acima e confira as opções disponíveis.
+        </p>
+    </div>
+
+</main>
+
+<footer>
+    <p>© 2026 Sorte Aqui - Todos os direitos reservados.</p>
+    <p>Jogue com responsabilidade. Proibido para menores de 18 anos.</p>
+</footer>
+
+</body>
+</html>
